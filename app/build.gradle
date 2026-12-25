@@ -1,11 +1,10 @@
 plugins {
     id 'com.android.application'
-    id 'org.jetbrains.kotlin.android'
 }
 
 android {
     namespace 'ie.ayc.wearos'
-    compileSdk 33
+    compileSdk 37
 
     packagingOptions {
         exclude 'META-INF/DEPENDENCIES'
